@@ -1,0 +1,3 @@
+-our ML systems get deployed on problems and dset distributions have nothing to do with what we train them on
+-point out own failures
+-robust AI ML that's what it needs

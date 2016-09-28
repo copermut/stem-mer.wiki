@@ -1,0 +1,4 @@
+-Mac and Linux `ls` behaviour differs
+-e.g. `ls` will not show the available files if you double tap
+-design decision appears to be: response [screen flash rather than sound] can mean either 
+-...restrictive regardless of 'more visually smooth' or allegedly tacit
